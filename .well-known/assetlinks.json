@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.foxos.crosstoday.twa",
+        "sha256_cert_fingerprints": ["9A:4B:48:08:6A:28:42:1F:CF:30:34:12:70:7C:CE:85:6B:DB:8F:58:F4:78:9B:DB:45:29:D0:3F:0D:B4:95:FA"]
+      }
+    }]
